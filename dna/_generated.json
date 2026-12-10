@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0xc345e17cd58e47f9"
+      "hash": "0x83384df331143de2"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0xf3b26f78b7b8fe1a"
+      "hash": "0x9dda4cc152d6efa3"
     },
     {
       "path": "doc/de/guides/blog-guide.md",

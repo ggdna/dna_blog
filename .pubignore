@@ -13,5 +13,4 @@ build
 .gg/publish_state.json
 
 # dna_blog
-/doc/*/guides/
-/doc/*/templates/
+/doc/
